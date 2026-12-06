@@ -1,0 +1,15 @@
+# ---------------------------------------------
+# Environment / secret files (all sub-directories)
+# ---------------------------------------------
+.env
+.env.*
+*.env
+!.env.example
+!.env.sample
+.streamlit/secrets.toml
+
+# ---------------------------------------------
+# Data files (CSV) in all sub-directories
+# ---------------------------------------------
+*.csv
+*.CSV
